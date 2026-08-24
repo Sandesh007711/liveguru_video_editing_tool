@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Sandesh007711/liveguru_timestamper-main/static/css/main.925580d2.css",
+    "main.js": "/Sandesh007711/liveguru_timestamper-main/static/js/main.509e8a98.js",
+    "index.html": "/Sandesh007711/liveguru_timestamper-main/index.html",
+    "main.925580d2.css.map": "/Sandesh007711/liveguru_timestamper-main/static/css/main.925580d2.css.map",
+    "main.509e8a98.js.map": "/Sandesh007711/liveguru_timestamper-main/static/js/main.509e8a98.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.925580d2.css",
+    "static/js/main.509e8a98.js"
+  ]
+}
