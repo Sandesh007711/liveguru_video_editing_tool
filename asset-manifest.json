@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Sandesh007711/liveguru_timestamper-main/static/css/main.925580d2.css",
-    "main.js": "/Sandesh007711/liveguru_timestamper-main/static/js/main.509e8a98.js",
-    "index.html": "/Sandesh007711/liveguru_timestamper-main/index.html",
-    "main.925580d2.css.map": "/Sandesh007711/liveguru_timestamper-main/static/css/main.925580d2.css.map",
-    "main.509e8a98.js.map": "/Sandesh007711/liveguru_timestamper-main/static/js/main.509e8a98.js.map"
+    "main.css": "/liveguru_video_editing_tool/static/css/main.925580d2.css",
+    "main.js": "/liveguru_video_editing_tool/static/js/main.97de3db4.js",
+    "index.html": "/liveguru_video_editing_tool/index.html",
+    "main.925580d2.css.map": "/liveguru_video_editing_tool/static/css/main.925580d2.css.map",
+    "main.97de3db4.js.map": "/liveguru_video_editing_tool/static/js/main.97de3db4.js.map"
   },
   "entrypoints": [
     "static/css/main.925580d2.css",
-    "static/js/main.509e8a98.js"
+    "static/js/main.97de3db4.js"
   ]
 }
